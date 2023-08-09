@@ -7,7 +7,7 @@ Genome annotation is the process of attaching biological information to sequence
 * identifying elements on the genome, a process called gene prediction, and
 * attaching biological information to these elements.
 
-Genome annotation is the process of deriving the structural and functional information of a protein or gene from a raw data set using different analysis, comparison, estimation, precision, and other mining techniques. Genome annotation is essential because the sequencing of the genome or [DNA](https://www.sciencedirect.com/topics/biochemistry-genetics-and-molecular-biology/dna) generates sequence information without its functional role. After the genome is sequenced, it must be annotated to bring more logical information about its structural features and functional roles
+Genome annotation is the process of deriving the structural and functional information of a protein or gene from a raw data set using different analysis, comparison, estimation, precision, and other mining techniques. Genome annotation is essential because the sequencing of the genome or DNA generates sequence information without its functional role. After the genome is sequenced, it must be annotated to bring more logical information about its structural features and functional roles
 
 ## Structural Annotation
 ORF, Gene Structure, Motifs, and Coding regions
